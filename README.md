@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I'm Brandon, a full stack developer based in London 🇬🇧
+
+I specialise in web app, custom shopify theme & full stack development with a key eye for great UI/UX design. 
+
+Currently working as a junior web developer at 54 Bit Studios.
+
 <!--
 **brandoncwaine/brandoncwaine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
